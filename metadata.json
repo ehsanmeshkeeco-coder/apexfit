@@ -1,0 +1,6 @@
+{
+  "name": "Kinetix — Personal AI Fitness Coach",
+  "description": "Personal AI bodybuilding coach, smart nutrition & Persian food scanner, budget meal optimizer, progressive overload workout companion, and body transformation analytics.",
+  "requestFramePermissions": ["microphone", "camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
